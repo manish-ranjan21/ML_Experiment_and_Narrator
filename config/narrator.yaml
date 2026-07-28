@@ -1,0 +1,6 @@
+model: us.anthropic.claude-haiku-4-5-20251001-v1:0
+prompt_version: v1
+max_retries: 2
+temperature: 0.0
+max_tokens: 2048
+confidence_threshold_pct: 2.0

@@ -1,0 +1,24 @@
+dataset: data/telco_churn.csv
+target_column: Churn
+test_size: 0.2
+random_seed: 42
+selection_metric: f1
+
+models:
+  - name: logistic_regression
+    estimator: sklearn.linear_model.LogisticRegression
+    params:
+      max_iter: 1000
+      random_state: 42
+
+  - name: random_forest
+    estimator: sklearn.ensemble.RandomForestClassifier
+    params:
+      n_estimators: 200
+      random_state: 42
+
+  - name: gradient_boosting
+    estimator: sklearn.ensemble.GradientBoostingClassifier
+    params:
+      n_estimators: 100
+      random_state: 42

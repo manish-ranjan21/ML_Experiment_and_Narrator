@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+.env
+results/.narrator_cache/
+mlflow_data/
